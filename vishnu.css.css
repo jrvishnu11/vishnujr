@@ -1,0 +1,68 @@
+
+*{
+ background-color: black;
+ color: aqua;
+ font-style: italic;
+}
+h1{
+    color: violet;
+}
+h3{
+    display: inline;
+
+}
+ol.hover{
+     color: brown;
+}
+.tab-tittles{
+    display: flex;
+    margin: 20px  0  40px;
+    
+}
+.tab-links{
+    margin-right: 50px;
+    font-family: 19px;
+    font-weight: 500;
+    cursor: pointer;
+    
+}
+.tab-links{
+    max-width: fit-content;
+    margin-left: 19%;
+}
+/*
+.tab-links::after{
+    content:'';
+    width: 0px;
+    height: 3px;
+    background:red;
+    position: absolute;
+    left: 0;
+    bottom: _9px;
+    transition: 0.5s;
+}
+.tab-links.active-links::after{
+    width: 3%;
+}
+    */
+.tab-contents ul li{
+    list-style: none;
+    margin: 10px 0;
+
+}
+.tab-contents ul li span{
+    color:yellow;
+    font-size: 16px;
+}
+.tab-contents{
+    display: none;
+}
+.tab-contents.active-tab{
+    display: block;
+}
+p{
+    
+font-style: italic; 
+ font-size: medium;
+    
+}
